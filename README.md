@@ -17,8 +17,6 @@
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Journal of Power Sources, Vol. 650, 237503 (2025), available online at https://doi.org/10.1016/j.jpowsour.2025.237503. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
 
-> **Code & Data Availability Statement:** Source code and proprietary laboratory NCM aging datasets are not publicly hosted in this repository. Public validation subsets from the NASA Prognostics Center of Excellence (NCA cells) are detailed in the manuscript. This page provides the freely accessible Accepted Manuscript and methodological overview for academic reference.
-
 ---
 
 ## 🔍 Research Problem: Small-Sample Cold Start Under Harsh Operating Regimes
