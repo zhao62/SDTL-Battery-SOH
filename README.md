@@ -34,7 +34,7 @@ Online **State-of-Health (SOH)** estimation is critical for safe **Battery Manag
 
 ---
 
-## 🧠 Methodology Overview (SDTL)
+## ⚙️ Methodology Overview (SDTL)
 
 1. **Multi-Source Health Indicator Extraction & PCC Selection:** From high-frequency mid-SOC intervals (`3.8–4.2 V` charge and `3.8–3.4 V` discharge), 18 statistical, electrochemical, and dynamic health indicators (HIs) are extracted across voltage, current, and incremental capacity (IC) curves, and the most strongly correlated HIs are selected via Pearson Correlation Coefficient (PCC).
 2. **Self-Attention Feature Representation:** A multi-head self-attention backbone with sinusoidal positional encoding captures global temporal degradation dependencies across sliding-window sequences without sequential recurrent bottlenecks.
