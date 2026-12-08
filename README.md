@@ -7,6 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/SDTL-Battery-SOH/SDTL-Battery-SOH-Transfer-Learning-Li-2025.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/SDTL-Battery-SOH/)
 [![Journal](https://img.shields.io/badge/Journal_of_Power_Sources_(Elsevier)-2025-orange)](https://doi.org/10.1016/j.jpowsour.2025.237503)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
